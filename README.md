@@ -1,4 +1,4 @@
-# uc-breach-analysis
+# UC_Breach_Analysis
 Analysis of the UC Health data breach including attack timeline, security gaps and recommendations 
 - Overview
 - Attack Timeline
